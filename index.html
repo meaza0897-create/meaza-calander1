@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lavender Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="logo">✿ Lavender Calendar</div>
+      <p>Your beautiful space to plan every day.</p>
+      <div class="student-details">
+        <p><strong>Name: Meaza Tegegne</strong></p>
+        <p><strong>ID: 00038/18</strong></p>
+      </div>
+    </header>
+    <main class="dashboard">
+      <section class="calendar-section">
+        <div class="calendar-header">
+          <div><h1 id="monthYear">Month Year</h1><p>Organize your special days</p></div>
+          <div class="toolbar">
+            <div class="navigation">
+              <button id="prevMonth" aria-label="Previous">❮</button>
+              <button id="todayBtn">Today</button>
+              <button id="nextMonth" aria-label="Next">❯</button>
+            </div>
+            <div class="menu-wrap">
+              <button id="viewMenuBtn" class="menu-button">▦ View</button>
+              <div id="viewMenu" class="dropdown">
+                <button data-view="year">▦　Year view</button>
+                <button data-view="month">▦　Month view</button>
+                <button data-view="week">▤　Week view</button>
+                <button data-view="three">▦　Three-day view</button>
+                <button data-view="agenda">☷　Agenda view</button>
+              </div>
+            </div>
+            <div class="menu-wrap">
+              <button id="moreMenuBtn" class="menu-button" aria-label="More options">⋮</button>
+              <div id="moreMenu" class="dropdown more-dropdown">
+                <button id="searchBtn">⌕　Search for events</button>
+                <button id="jumpBtn">➜　Jump to date</button>
+                <button id="calculateBtn">＋　Calculate date</button>
+                <button id="settingsBtn">⚙　Settings</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="calendarContent"></div>
+      </section>
+      <aside class="sidebar">
+        <div class="event-form">
+          <h2>✨ Add New Event</h2>
+          <form id="eventForm">
+            <input type="text" id="eventTitle" placeholder="Event name" maxlength="80" required>
+            <input type="date" id="eventDate" required>
+            <input type="time" id="eventTime">
+            <button type="submit" class="add-btn">+ Add Event</button>
+          </form>
+        </div>
+        <div class="upcoming">
+          <h2>Upcoming Events 🌸 <span id="eventCount" class="count">0</span></h2>
+          <div id="eventList"></div>
+        </div>
+      </aside>
+    </main>
+    <footer>Made with 💜 | Lavender Calendar</footer>
+  </div>
+
+  <div id="dialogOverlay" class="dialog-overlay" hidden>
+    <div class="dialog" role="dialog" aria-modal="true">
+      <button id="closeDialog" class="close-dialog" aria-label="Close">×</button>
+      <div id="dialogContent"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
