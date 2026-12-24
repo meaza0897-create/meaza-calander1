@@ -3,77 +3,150 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lavender Calendar</title>
+  <meta name="description" content="Meaza Tegegne's personal portfolio website.">
+  <title>Meaza Tegegne | Information Systems Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-  <div class="app">
-    <header>
-      <div class="logo">✿ Lavender Calendar</div>
-      <p>Your beautiful space to plan every day.</p>
-      <div class="student-details">
-        <p><strong>Name: Meaza Tegegne</strong></p>
-        <p><strong>ID: 00038/18</strong></p>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">M</span><span>MEAZA<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+  
+        <li><a class="nav-contact" href="#contact">Contact Me <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> INFORMATION SYSTEMS STUDENT</p>
+          <h1>Hello, I'm<br><span>Meaza Tegegne.</span></h1>
+          <p class="hero-description">A curious third-year Information Systems student at the University of Gondar, building my knowledge in web design and technology one step at a time.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Let's Connect <span>↗</span></a>
+            <a class="button button-ghost" href="#about">Explore My Profile</a>
+          </div>
+          <div class="social-links">
+            <a href="https://www.facebook.com/selam.tg.104?mibextid=rs40aB7s9ucbxw6v"
+            target="_blank" 
+            rel="noopener noreferrer"
+            aria-label="facebook">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          </div>
+          <div class="hero-note"><span class="note-line"></span> Learning today. Creating tomorrow.</div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="profile-card">
+            <div class="profile-top"><span>PERSONAL PROFILE</span><span class="live-dot"></span></div>
+            <div class="avatar">
+            <img src="meaza.jpg"alt="meaza tegegne">
+            </div>
+            <h2>Meaza Tegegne</h2>
+            <p>Information Systems Student</p>
+            <div class="profile-tags"><span>HTML</span><span>CSS</span><span>Learning</span></div>
+            <div class="profile-bottom"><span>UNIVERSITY OF GONDAR</span><span>03 / YEAR</span></div>
+          </div>
+          <div class="floating-chip chip-code"><span>&lt;/&gt;</span> Web Design</div>
+          <div class="floating-chip chip-star">✦ <span>Creative mind</span></div>
+        </div>
       </div>
-    </header>
-    <main class="dashboard">
-      <section class="calendar-section">
-        <div class="calendar-header">
-          <div><h1 id="monthYear">Month Year</h1><p>Organize your special days</p></div>
-          <div class="toolbar">
-            <div class="navigation">
-              <button id="prevMonth" aria-label="Previous">❮</button>
-              <button id="todayBtn">Today</button>
-              <button id="nextMonth" aria-label="Next">❯</button>
-            </div>
-            <div class="menu-wrap">
-              <button id="viewMenuBtn" class="menu-button">▦ View</button>
-              <div id="viewMenu" class="dropdown">
-                <button data-view="year">▦　Year view</button>
-                <button data-view="month">▦　Month view</button>
-                <button data-view="week">▤　Week view</button>
-                <button data-view="three">▦　Three-day view</button>
-                <button data-view="agenda">☷　Agenda view</button>
-              </div>
-            </div>
-            <div class="menu-wrap">
-              <button id="moreMenuBtn" class="menu-button" aria-label="More options">⋮</button>
-              <div id="moreMenu" class="dropdown more-dropdown">
-                <button id="searchBtn">⌕　Search for events</button>
-                <button id="jumpBtn">➜　Jump to date</button>
-                <button id="calculateBtn">＋　Calculate date</button>
-                <button id="settingsBtn">⚙　Settings</button>
-              </div>
-            </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container two-column">
+        <div class="section-heading">
+          <p class="eyebrow">01 / ABOUT ME</p>
+          <h2>Curious about<br><span>what's possible.</span></h2>
+          <div class="heading-rule"></div>
+        </div>
+        <div class="about-content">
+          <p class="lead">I am Meaza, an Information Systems student who is interested in how technology can solve real-world problems.</p>
+          <p>I am currently in my third year at the University of Gondar. I am developing my skills in HTML and CSS and continuing to learn more about web development and information technology.</p>
+          <p>This portfolio is a place to introduce myself, share what I am learning, and show my progress as I grow in the technology field.</p>
+          <div class="about-facts">
+            <div><strong>3rd</strong><span>Year student</span></div>
+            <div><strong>IS</strong><span>Field of study</span></div>
+            <div><strong>UoG</strong><span>University of Gondar</span></div>
           </div>
         </div>
-        <div id="calendarContent"></div>
-      </section>
-      <aside class="sidebar">
-        <div class="event-form">
-          <h2>✨ Add New Event</h2>
-          <form id="eventForm">
-            <input type="text" id="eventTitle" placeholder="Event name" maxlength="80" required>
-            <input type="date" id="eventDate" required>
-            <input type="time" id="eventTime">
-            <button type="submit" class="add-btn">+ Add Event</button>
-          </form>
-        </div>
-        <div class="upcoming">
-          <h2>Upcoming Events 🌸 <span id="eventCount" class="count">0</span></h2>
-          <div id="eventList"></div>
-        </div>
-      </aside>
-    </main>
-    <footer>Made with 💜 | Lavender Calendar</footer>
-  </div>
+      </div>
+    </section>
 
-  <div id="dialogOverlay" class="dialog-overlay" hidden>
-    <div class="dialog" role="dialog" aria-modal="true">
-      <button id="closeDialog" class="close-dialog" aria-label="Close">×</button>
-      <div id="dialogContent"></div>
-    </div>
-  </div>
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">02 / WHAT I KNOW</p>
+          <h2>My current <span>skills.</span></h2>
+          <p>These are the skills I am practicing and developing as an Information Systems student.</p>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card"><div class="skill-icon">&lt;/&gt;</div><h3>HTML</h3><p>Creating the structure and content of web pages.</p><span class="skill-level">FOUNDATION</span></article>
+          <article class="skill-card"><div class="skill-icon">✳</div><h3>CSS</h3><p>Styling web pages with colors, layouts, and responsive design.</p><span class="skill-level">FOUNDATION</span></article>
+          <article class="skill-card skill-card-learning"><div class="skill-icon">↗</div><h3>Always Learning</h3><p>Continuously improving my knowledge and exploring new technologies.</p><span class="skill-level">IN PROGRESS</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container education-wrap">
+        <div class="section-intro">
+          <p class="eyebrow">03 / MY JOURNEY</p>
+          <h2>Education &amp; <span>growth.</span></h2>
+        </div>
+        <div class="education-card">
+          <div class="education-icon">✦</div>
+          <div class="education-info">
+            <span class="education-year">CURRENTLY STUDYING</span>
+            <h3>University of Gondar</h3>
+            <p>Bachelor's studies in Information Systems</p>
+            <span class="education-status"><span class="status-dot"></span> Third-year student</span>
+          </div>
+          <div class="education-side">ETHIOPIA<br><strong>UoG</strong></div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-panel">
+        <div class="contact-copy">
+          <p class="eyebrow">05 / GET IN TOUCH</p>
+          <h2>Let's start a<br><span>conversation.</span></h2>
+          <p>Have a question, an idea, or an opportunity to share? I would be happy to connect.</p>
+          <a class="button button-light" href="mailto:meazategegne3@gmail.com">Send Me an Email <span>↗</span></a>
+        </div>
+        <div class="contact-details">
+          <div class="contact-item"><span class="contact-label">EMAIL</span><a href="mailto:meazategegne3@gmail.com">meazategegne3@gmail.com ↗</a></div>
+          <div class="contact-item"><span class="contact-label">SOCIAL</span><a href="https://www.facebook.com/selam.tg.104?mibextid=rs40aB7s9ucbxw6v" target="_blank" rel="noopener noreferrer">Facebook ↗</a><small>Replace this link with Meaza's Facebook profile URL.</small></div>
+          <div class="contact-item"><span class="contact-label">LOCATION / STUDY</span><span>University of Gondar, Ethiopia</span></div>
+        </div>
+        <div class="contact-decoration">MT<span>.</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">M</span><span>MEAZA<span class="brand-dot">.</span></span></a><p>Designed &amp; built with care by Meaza Tegegne.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div>
+    <div class="container copyright">© <span id="year"></span> Meaza Tegegne. All rights reserved.</div>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>
